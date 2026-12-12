@@ -1,0 +1,7 @@
+boto3
+pandas
+pytest
+requests
+docker
+psutil
+matplotlib

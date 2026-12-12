@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-12T14:05:24.948985",
+  "total_experiments": 1,
+  "successful_experiments": 1,
+  "success_rate": 100.0,
+  "experiment_details": [
+    {
+      "timestamp": "2026-12-12T14:05:24.935148",
+      "type": "TEST",
+      "description": "Test report entry",
+      "success": true,
+      "duration": 0
+    }
+  ],
+  "statistics": [
+    {
+      "type": "TEST",
+      "total": 1,
+      "successful": 1,
+      "average_duration": 0.0,
+      "success_rate": 100.0
+    }
+  ]
+}
